@@ -1,0 +1,8 @@
+# AI Face Recognition Door Lock System
+# Python Dependencies
+# (Your existing .venv already has these packages installed)
+
+opencv-contrib-python>=4.8.0
+numpy>=1.24.0
+pyserial>=3.5
+

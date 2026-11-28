@@ -1,0 +1,21 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Personal face dataset images (privacy) & trained biometric model
+dataset/*/
+!dataset/README.txt
+trainer/*.yml
+trainer/labels.json
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
